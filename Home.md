@@ -2,7 +2,7 @@
 This is a tutorial on Git as a command line tool.  
 
 ## Step 1   
-Log into Github.com and go to emily-tucker/410AgileDevelopmentProject-  
+Log into Github.com and go to the proper repository
 ![](http://wiki.western.edu/mcis/images/5/56/Poop.png)  
 ## Step 2   
 Copy the clone URL.  
